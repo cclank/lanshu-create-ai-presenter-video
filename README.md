@@ -234,7 +234,7 @@ Issues and pull requests are welcome, especially compatibility reports and impro
 
 ## Author
 
-Created and maintained by **岚叔 (Lanshu)**. [@LufzzLiz on X](https://x.com/LufzzLiz)
+Created and maintained by **岚叔 (Lanshu)**. [@lanshu on X](https://x.com/lanshu) · [Agent field notes](https://lanshuagent.com/agent/)
 
 ## License
 
