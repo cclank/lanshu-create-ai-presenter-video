@@ -234,7 +234,7 @@ bash tests/explainer_smoke.sh
 
 ## 作者
 
-由 **岚叔（Lanshu）** 创建并维护。[@LufzzLiz on X](https://x.com/LufzzLiz)
+由 **岚叔（Lanshu）** 创建并维护。[@lanshu on X](https://x.com/lanshu) · [Agent 实战笔记](https://lanshuagent.com/agent/)
 
 ## 许可证
 
