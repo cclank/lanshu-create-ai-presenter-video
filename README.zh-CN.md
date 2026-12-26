@@ -232,6 +232,16 @@ bash tests/explainer_smoke.sh
 
 欢迎提交 Issue 和 Pull Request，分享在不同工具和服务商上的使用情况，也欢迎改进制作和验收流程。新增风格可参考[风格包规范](explainer/KITS.md)和[起步模板说明](explainer/STARTER-BRIEF.md)。
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-create-ai-presenter-video&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-create-ai-presenter-video&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-create-ai-presenter-video&amp;type=date&amp;legend=top-left" />
+    <img alt="cclank/lanshu-create-ai-presenter-video 的 Star 增长曲线" src="https://api.star-history.com/chart?repos=cclank/lanshu-create-ai-presenter-video&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ## 作者
 
 由 **岚叔（Lanshu）** 创建并维护。[@lanshu on X](https://x.com/lanshu) · [Agent 实战笔记](https://lanshuagent.com/agent/)

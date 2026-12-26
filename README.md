@@ -232,6 +232,16 @@ CI runs metadata, portability, and source checks alongside both smoke tests on p
 
 Issues and pull requests are welcome, especially compatibility reports and improvements to production or QA. To add a style, review the [kit contract](explainer/KITS.md) and [starter brief](explainer/STARTER-BRIEF.md).
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-create-ai-presenter-video&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-create-ai-presenter-video&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-create-ai-presenter-video&amp;type=date&amp;legend=top-left" />
+    <img alt="Star History for cclank/lanshu-create-ai-presenter-video" src="https://api.star-history.com/chart?repos=cclank/lanshu-create-ai-presenter-video&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ## Author
 
 Created and maintained by **岚叔 (Lanshu)**. [@lanshu on X](https://x.com/lanshu) · [Agent field notes](https://lanshuagent.com/agent/)
